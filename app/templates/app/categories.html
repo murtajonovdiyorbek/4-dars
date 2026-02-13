@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kategoriya</title>
+</head>
+<body>
+<h1>Kategoriya</h1>
+
+{% for categorie in categories %}
+<p>{{ categorie.name }} - {{ categorie.description }}</p>
+{% endfor %}
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>product</title>
+</head>
+<body>
+<h1>Mahsulotlar</h1>
+
+{% for product in products %}
+<p>{{ product.name }}  {{ product.price }}  {{ product.category.name }}</p>
+{% endfor %}
+</body>
+</html>

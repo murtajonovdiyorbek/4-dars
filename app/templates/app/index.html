@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>FN36</title>
+</head>
+<body>
+  <h1>Salam aleykum!</h1>
+
+  <h2>Category</h2>
+  <ul>
+    {% for categorie in categories %}
+      <li><b>{{ categorie.name }}</b> — {{ categorie.description }}</li>
+    {% endfor %}
+  </ul>
+
+  <h2>Product</h2>
+  <ul>
+    {% for product in products %}
+      <li>
+        <b>{{ product.name }}</b> ({{ product.category.name }})
+        {{ product.description }}
+      </li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
